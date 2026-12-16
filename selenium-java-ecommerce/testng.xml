@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+  <test name="Test">
+    <parameter name="email" value="mailtoanitha2023@gmail.com"/>
+    <parameter name="password" value="Pranav#15"/>
+    <classes>
+      <class name="TestCases.LoginValidation"/>
+    </classes>
+  </test>
+</suite>
